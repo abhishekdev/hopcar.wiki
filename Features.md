@@ -8,4 +8,4 @@ Hopcar UI layout is responsive to the different screen sizes. The components are
 
 ### Mobile Experience
 
-<img src="../assets/hopcar-S.gif" width="320"/>
+<img src="./assets/hopcar-S.gif" width="320"/>
